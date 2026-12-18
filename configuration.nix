@@ -209,9 +209,10 @@
     "nix-command" 
     "flakes" 
   ];
-  nix.settings.substituters = [
-    "https://mirrors.tuna.tsinghua.edu.cn/nix-channels/store"
-  ]; 
+ # if you need mirrors
+ # nix.settings.substituters = [
+    # "https://mirrors.tuna.tsinghua.edu.cn/nix# -channels/store"
+ # ]; 
   system.stateVersion = "26.05"; # Did you read the comment?
 
 }
