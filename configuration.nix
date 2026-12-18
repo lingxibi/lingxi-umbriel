@@ -70,7 +70,6 @@
       variant = " ";
     };
   };
-  # 登录管理器改用 greetd + noctalia-greeter(见 noctalia-umbriel.nix)
   # services.displayManager.gdm.enable = true;
   services.desktopManager = {
     gnome.enable = true;
@@ -151,11 +150,12 @@
     kotlin
     kotlin-native
   ];
-  programs.clash-verge = {
-    enable = true;
-    package = pkgs.clash-verge-rev;
-    serviceMode = true;
-    autoStart = true;
+ # if need use proxy
+ # programs.clash-verge = {
+ #  enable = true;
+ #  package = pkgs.clash-verge-rev;
+ #  serviceMode = true;
+ #  autoStart = true;
   };
   programs.steam = {
     enable = true;
