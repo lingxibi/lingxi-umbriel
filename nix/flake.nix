@@ -10,7 +10,6 @@
     };
 
     umbriel = {
-      # 用 git+https 协议;上游声明 inputs.self.submodules,github 协议不支持
       url = "git+https://github.com/noctalia-dev/umbriel";
       inputs.nixpkgs.follows = "nixpkgs";
     };

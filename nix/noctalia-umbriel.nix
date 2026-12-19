@@ -1,5 +1,3 @@
-# Umbriel compositor + Noctalia shell 集成模块
-# 经 GDM 登录时选择 "Umbriel" 会话;GNOME 保留可用。
 { pkgs, inputs, lib, ... }:
 
 {
@@ -45,22 +43,20 @@
     mpvpaper
     mpv
     ffmpeg
-    bibata-cursors   # 光标主题
+    bibata-cursors   
   ];
 
-  # Noctalia 默认字体
   fonts.packages = [ pkgs.nerd-fonts.jetbrains-mono ];
 
-  # 光标主题(Bibata 现代冰蓝,全局含 X11 应用)
+
   environment.variables.XCURSOR_THEME = "Bibata-Modern-Ice";
   environment.variables.XCURSOR_SIZE = "24";
 
-  # 系统级默认配置(对所有用户生效,低于 ~/.config)
+
   environment.etc."xdg/umbriel/config.toml".source = ./umbriel.toml;
   environment.etc."xdg/noctalia/config.toml".source = ./noctalia.toml;
 
-  # Noctalia v5 从用户配置目录加载 TOML；为新配置建立到系统配置的链接。
-  # L 不覆盖已存在的用户文件；GUI 调整仍保存在 ~/.local/state/noctalia/。
+
   systemd.user.tmpfiles.rules = [
     "d %h/.config/noctalia 0755 - - -"
     "L %h/.config/noctalia/config.toml - - - - /etc/xdg/noctalia/config.toml"
