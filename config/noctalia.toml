@@ -37,7 +37,7 @@ font_scale = 0.95
 color = "on_surface"
 capsule = true
 capsule_fill = "secondary"
-capsule_radius = "auto"
+capsule_radius = "8"
 capsule_thickness = 0.75
 capsule_padding = 10
 capsule_opacity = 0.35999999195337296
@@ -94,14 +94,14 @@ capsule_opacity = 1.0
 style = "regular"
 show_labels = true
 label_source = "id"
-show_all_outputs = false
+show_all_outputs = ["*"]
 hide_when_empty = false
 pill_scale = 0.85
 active_pill_size = 1.6
 inactive_pill_size = 0.85
 focused_color = "#CBA6F7"
 occupied_color = "#89B4FA"
-empty_color = "surface_variant"
+empty_color = "surface_container"
 urgent_color = "error"
 capsule_radius = 10.0
 
@@ -159,7 +159,7 @@ capsule_fill = "on_primary"
 capsule_opacity = 0.4
 show_when_idle = true
 
-# 官方插件源 + 启用视频壁纸插件
+# 视频壁纸插件
 [plugins]
 enabled = ["noctalia/mpvpaper"]
 auto_update = "official"
@@ -170,7 +170,7 @@ kind = "git"
 location = "https://github.com/noctalia-dev/official-plugins"
 enabled = true
 
-# 动态壁纸:从目录随机轮播
+# 幻灯片滚动
 [wallpaper]
 enabled = true
 fill_mode = "crop"
