@@ -17,7 +17,7 @@
   nixpkgs.config.allowUnfree = true;
   boot.loader.efi.canTouchEfiVariables = true;
   boot.loader.grub.useOSProber = true;
-  #bootloader,wifi
+  #bootloader, wifi，adjust according to your machine.
   boot.loader.systemd-boot.enable = false;
   boot.blacklistedKernelModules = [ "bitland_mifs_wmi" ];
   hardware.enableRedistributableFirmware = true;
@@ -33,7 +33,7 @@
   # networking.proxy.noProxy = "127.0.0.1,localhost,internal.domain";
 
   # Select internationalisation properties，this take Chinese as an example，if you is an English speakers don't need these settings.
-  i18n.defaultLocale = "zh_CN.UTF-8";
+  i18n.defaultLocale = "en_US.UTF-8";
   i18n.extraLocaleSettings = {
     LC_ADDRESS = "zh_CN.UTF-8";
     LC_IDENTIFICATION = "zh_CN.UTF-8";
@@ -211,7 +211,7 @@
   ];
  # if you need mirrors
  # nix.settings.substituters = [
-    # "https://mirrors.tuna.tsinghua.edu.cn/nix# -channels/store"
+    # "https://mirrors.tuna.tsinghua.edu.cn/nix-channels/store"
  # ]; 
   system.stateVersion = "26.05"; # Did you read the comment?
 
